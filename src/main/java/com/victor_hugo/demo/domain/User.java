@@ -1,0 +1,14 @@
+package com.victor_hugo.demo.domain;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter
+@Setter
+@AllArgsConstructor
+public class User {
+    
+    private String name;
+    private String email;
+}
